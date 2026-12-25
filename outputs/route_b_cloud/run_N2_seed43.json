@@ -1,0 +1,117 @@
+{
+  "ablation": "N2",
+  "seed": 43,
+  "config": {
+    "seed": 42,
+    "data": {
+      "features": "outputs/features.csv",
+      "seq_dir": "outputs/cv_sequences",
+      "filter": [
+        "label_valid",
+        "model_eligible",
+        "cv_window_ok"
+      ]
+    },
+    "features": {
+      "names": [
+        "CCCT",
+        "CVCT",
+        "TCT",
+        "CVCT_ratio",
+        "t50",
+        "I50",
+        "auc_y",
+        "beta",
+        "dT_CV",
+        "dTdt_max"
+      ],
+      "log1p": [
+        "CCCT",
+        "CVCT",
+        "TCT",
+        "t50",
+        "auc_y",
+        "beta"
+      ]
+    },
+    "model": {
+      "seq_len": 64,
+      "channels": [
+        16,
+        32,
+        64
+      ],
+      "kernels": [
+        5,
+        5,
+        3
+      ],
+      "hidden": [
+        64,
+        64,
+        32,
+        64
+      ],
+      "n_seg": 8,
+      "dropout": 0.1
+    },
+    "training": {
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 16,
+      "chunk_len": 32,
+      "stride": 16,
+      "epochs": 200,
+      "data_huber_delta": 0.01,
+      "rec_huber_delta": 0.05,
+      "patience": 20
+    },
+    "physics": {
+      "ratio": 0.1,
+      "lambda_rec": 1.0,
+      "lambda_mono": 0.1,
+      "lambda_smooth": 0.01,
+      "lambda_ode": 0.1,
+      "lambda_range": 0.01,
+      "eps_mono": 0.002,
+      "warmup_epochs": 10,
+      "ramp_epochs": 20
+    },
+    "outputs": {
+      "dir": "outputs/route_b"
+    }
+  },
+  "physics_effective": {
+    "ratio": 0.1,
+    "lambda_rec": 0.0,
+    "lambda_mono": 0.0,
+    "lambda_smooth": 0.0,
+    "lambda_ode": 0.0,
+    "lambda_range": 0.0,
+    "eps_mono": 0.002,
+    "warmup_epochs": 10,
+    "ramp_epochs": 20,
+    "decoder": "physics"
+  },
+  "decoder": "physics",
+  "lam_eff": {
+    "rec": 0.0,
+    "mono": 0.0,
+    "smooth": 0.0,
+    "ode": 0.0,
+    "range": 0.0
+  },
+  "lam_scales": {
+    "rec": 1e-12,
+    "mono": 5.84724096596341,
+    "smooth": 11820.864656808037,
+    "ode": 7.721462967737381,
+    "range": 1e-12
+  },
+  "n_params": 36869,
+  "best_epoch": 38,
+  "best_val_MAE_pp": 0.4203726649284363,
+  "sigma_fade": 0.00012199999999995548,
+  "train_time_s": 433.0,
+  "device": "cuda"
+}

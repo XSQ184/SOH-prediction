@@ -1,0 +1,20 @@
+# SOH 项目环境（conda env: batteryml）
+# 实际解释器：Python 3.12.16 (Anaconda)
+numpy==1.26.4
+pandas==3.0.6
+scikit-learn==1.9.1
+scipy==1.17.1
+PyYAML==6.0.3
+matplotlib==3.11.2
+joblib==1.6.0
+threadpoolctl==3.8.0
+
+# --- 路线 B（PINN / CNN）与 PINN-A 深度模型 ---
+# 实测 torch 2.5.1+cu121；CPU 或 CUDA 版本请按平台选择 index-url：
+#   pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1
+
+# --- EDA Notebook 执行 / 交付物检查 ---
+nbformat==5.11.1
+nbconvert==7.17.2
+ipykernel==7.4.0

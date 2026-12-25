@@ -1,0 +1,47 @@
+# PINN-A 训练配置（PLAN §12.2 / §22.4；特征与预处理对齐主实验冻结配置）
+seed: 42
+
+data:
+  features: outputs/features.csv     # 相对项目根目录；云端上传后即在此路径
+  split: outputs/split.json          # 可选核对；script 用 features.csv 的 split 列
+  split_column: split
+  group_column: cell_id
+  filter: [label_valid, model_eligible, cv_window_ok]
+
+features:
+  # 冻结的 10 维 A1（与 Ridge/RF 完全相同）
+  names: [CCCT, CVCT, TCT, CVCT_ratio, t50, I50, auc_y, beta, dT_CV, dTdt_max]
+  log1p: [CCCT, CVCT, TCT, t50, auc_y, beta]
+  standardize: true
+  missing_strategy: train_median
+
+model:
+  hidden: [64, 64, 32]
+  dropout: 0.1
+
+training:
+  optimizer: AdamW
+  lr: 0.001
+  weight_decay: 0.0001
+  batch_size: 16
+  chunk_len: 32
+  stride: 16
+  epochs: 200
+  data_huber_delta: 0.01      # SOH 小数上的 1 pp 软阈值
+  scheduler: ReduceLROnPlateau
+  patience: 20
+  monitor: val_MAE
+
+physics:
+  lambda_mono: 0.1
+  lambda_smooth: 0.01
+  lambda_ode: 0.1
+  lambda_range: 0.01
+  lambda_init: 0.01           # 预留；当前脚本未启用（PLAN 允许不用，MATR 首圈约 0.95–0.98）
+  eps_mono: 0.002
+  sigma_fade: auto            # 由训练集 median(|ΔSOH/Δk|) 自动计算
+  warmup_epochs: 10
+  ramp_epochs: 20
+
+outputs:
+  dir: outputs/pinn_a

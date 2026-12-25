@@ -1,0 +1,729 @@
+{
+  "n_cells": 180,
+  "n_cycles": 154231,
+  "cv_ok": 153842,
+  "cv_rate": 0.9975,
+  "seq_len": 64,
+  "per_cell": {
+    "MATR_b1c11": {
+      "n_cycles": 786,
+      "cv_ok": 785
+    },
+    "MATR_b1c10": {
+      "n_cycles": 904,
+      "cv_ok": 904
+    },
+    "MATR_b1c12": {
+      "n_cycles": 900,
+      "cv_ok": 900
+    },
+    "MATR_b1c0": {
+      "n_cycles": 1850,
+      "cv_ok": 1849
+    },
+    "MATR_b1c13": {
+      "n_cycles": 895,
+      "cv_ok": 895
+    },
+    "MATR_b1c1": {
+      "n_cycles": 2158,
+      "cv_ok": 2145
+    },
+    "MATR_b1c15": {
+      "n_cycles": 717,
+      "cv_ok": 717
+    },
+    "MATR_b1c14": {
+      "n_cycles": 878,
+      "cv_ok": 877
+    },
+    "MATR_b1c16": {
+      "n_cycles": 860,
+      "cv_ok": 860
+    },
+    "MATR_b1c17": {
+      "n_cycles": 855,
+      "cv_ok": 855
+    },
+    "MATR_b1c18": {
+      "n_cycles": 689,
+      "cv_ok": 688
+    },
+    "MATR_b1c19": {
+      "n_cycles": 786,
+      "cv_ok": 786
+    },
+    "MATR_b1c20": {
+      "n_cycles": 532,
+      "cv_ok": 531
+    },
+    "MATR_b1c21": {
+      "n_cycles": 557,
+      "cv_ok": 556
+    },
+    "MATR_b1c22": {
+      "n_cycles": 889,
+      "cv_ok": 889
+    },
+    "MATR_b1c23": {
+      "n_cycles": 1012,
+      "cv_ok": 1011
+    },
+    "MATR_b1c24": {
+      "n_cycles": 1015,
+      "cv_ok": 1014
+    },
+    "MATR_b1c2": {
+      "n_cycles": 2235,
+      "cv_ok": 2232
+    },
+    "MATR_b1c25": {
+      "n_cycles": 852,
+      "cv_ok": 852
+    },
+    "MATR_b1c26": {
+      "n_cycles": 868,
+      "cv_ok": 868
+    },
+    "MATR_b1c27": {
+      "n_cycles": 840,
+      "cv_ok": 840
+    },
+    "MATR_b1c28": {
+      "n_cycles": 858,
+      "cv_ok": 857
+    },
+    "MATR_b1c29": {
+      "n_cycles": 915,
+      "cv_ok": 914
+    },
+    "MATR_b1c30": {
+      "n_cycles": 707,
+      "cv_ok": 706
+    },
+    "MATR_b1c32": {
+      "n_cycles": 729,
+      "cv_ok": 729
+    },
+    "MATR_b1c31": {
+      "n_cycles": 874,
+      "cv_ok": 872
+    },
+    "MATR_b1c3": {
+      "n_cycles": 1432,
+      "cv_ok": 1427
+    },
+    "MATR_b1c33": {
+      "n_cycles": 755,
+      "cv_ok": 754
+    },
+    "MATR_b1c35": {
+      "n_cycles": 701,
+      "cv_ok": 701
+    },
+    "MATR_b1c34": {
+      "n_cycles": 740,
+      "cv_ok": 740
+    },
+    "MATR_b1c36": {
+      "n_cycles": 702,
+      "cv_ok": 702
+    },
+    "MATR_b1c37": {
+      "n_cycles": 646,
+      "cv_ok": 646
+    },
+    "MATR_b1c38": {
+      "n_cycles": 615,
+      "cv_ok": 615
+    },
+    "MATR_b1c39": {
+      "n_cycles": 623,
+      "cv_ok": 623
+    },
+    "MATR_b1c40": {
+      "n_cycles": 964,
+      "cv_ok": 964
+    },
+    "MATR_b1c42": {
+      "n_cycles": 700,
+      "cv_ok": 700
+    },
+    "MATR_b1c41": {
+      "n_cycles": 1049,
+      "cv_ok": 1049
+    },
+    "MATR_b1c4": {
+      "n_cycles": 1707,
+      "cv_ok": 1701
+    },
+    "MATR_b1c43": {
+      "n_cycles": 649,
+      "cv_ok": 649
+    },
+    "MATR_b1c44": {
+      "n_cycles": 614,
+      "cv_ok": 614
+    },
+    "MATR_b1c45": {
+      "n_cycles": 597,
+      "cv_ok": 597
+    },
+    "MATR_b1c6": {
+      "n_cycles": 634,
+      "cv_ok": 633
+    },
+    "MATR_b1c7": {
+      "n_cycles": 868,
+      "cv_ok": 868
+    },
+    "MATR_b1c5": {
+      "n_cycles": 1072,
+      "cv_ok": 1070
+    },
+    "MATR_b2c1": {
+      "n_cycles": 169,
+      "cv_ok": 158
+    },
+    "MATR_b1c8": {
+      "n_cycles": 877,
+      "cv_ok": 877
+    },
+    "MATR_b2c0": {
+      "n_cycles": 325,
+      "cv_ok": 325
+    },
+    "MATR_b1c9": {
+      "n_cycles": 1052,
+      "cv_ok": 1051
+    },
+    "MATR_b2c11": {
+      "n_cycles": 504,
+      "cv_ok": 504
+    },
+    "MATR_b2c10": {
+      "n_cycles": 595,
+      "cv_ok": 592
+    },
+    "MATR_b2c12": {
+      "n_cycles": 490,
+      "cv_ok": 479
+    },
+    "MATR_b2c13": {
+      "n_cycles": 519,
+      "cv_ok": 511
+    },
+    "MATR_b2c14": {
+      "n_cycles": 508,
+      "cv_ok": 508
+    },
+    "MATR_b2c17": {
+      "n_cycles": 524,
+      "cv_ok": 518
+    },
+    "MATR_b2c18": {
+      "n_cycles": 522,
+      "cv_ok": 498
+    },
+    "MATR_b2c2": {
+      "n_cycles": 463,
+      "cv_ok": 463
+    },
+    "MATR_b2c19": {
+      "n_cycles": 488,
+      "cv_ok": 468
+    },
+    "MATR_b2c20": {
+      "n_cycles": 530,
+      "cv_ok": 529
+    },
+    "MATR_b2c21": {
+      "n_cycles": 519,
+      "cv_ok": 515
+    },
+    "MATR_b2c22": {
+      "n_cycles": 539,
+      "cv_ok": 536
+    },
+    "MATR_b2c24": {
+      "n_cycles": 523,
+      "cv_ok": 508
+    },
+    "MATR_b2c23": {
+      "n_cycles": 561,
+      "cv_ok": 541
+    },
+    "MATR_b2c25": {
+      "n_cycles": 486,
+      "cv_ok": 476
+    },
+    "MATR_b2c26": {
+      "n_cycles": 497,
+      "cv_ok": 480
+    },
+    "MATR_b2c27": {
+      "n_cycles": 494,
+      "cv_ok": 489
+    },
+    "MATR_b2c28": {
+      "n_cycles": 540,
+      "cv_ok": 510
+    },
+    "MATR_b2c29": {
+      "n_cycles": 521,
+      "cv_ok": 509
+    },
+    "MATR_b2c3": {
+      "n_cycles": 360,
+      "cv_ok": 357
+    },
+    "MATR_b2c30": {
+      "n_cycles": 506,
+      "cv_ok": 505
+    },
+    "MATR_b2c31": {
+      "n_cycles": 518,
+      "cv_ok": 512
+    },
+    "MATR_b2c32": {
+      "n_cycles": 543,
+      "cv_ok": 534
+    },
+    "MATR_b2c33": {
+      "n_cycles": 545,
+      "cv_ok": 544
+    },
+    "MATR_b2c34": {
+      "n_cycles": 525,
+      "cv_ok": 505
+    },
+    "MATR_b2c35": {
+      "n_cycles": 485,
+      "cv_ok": 469
+    },
+    "MATR_b2c36": {
+      "n_cycles": 559,
+      "cv_ok": 559
+    },
+    "MATR_b2c37": {
+      "n_cycles": 501,
+      "cv_ok": 499
+    },
+    "MATR_b2c38": {
+      "n_cycles": 486,
+      "cv_ok": 483
+    },
+    "MATR_b2c39": {
+      "n_cycles": 479,
+      "cv_ok": 464
+    },
+    "MATR_b2c4": {
+      "n_cycles": 470,
+      "cv_ok": 467
+    },
+    "MATR_b2c40": {
+      "n_cycles": 529,
+      "cv_ok": 527
+    },
+    "MATR_b2c41": {
+      "n_cycles": 451,
+      "cv_ok": 438
+    },
+    "MATR_b2c42": {
+      "n_cycles": 491,
+      "cv_ok": 489
+    },
+    "MATR_b2c43": {
+      "n_cycles": 486,
+      "cv_ok": 484
+    },
+    "MATR_b2c44": {
+      "n_cycles": 478,
+      "cv_ok": 475
+    },
+    "MATR_b2c45": {
+      "n_cycles": 513,
+      "cv_ok": 513
+    },
+    "MATR_b2c46": {
+      "n_cycles": 448,
+      "cv_ok": 448
+    },
+    "MATR_b2c5": {
+      "n_cycles": 506,
+      "cv_ok": 506
+    },
+    "MATR_b2c47": {
+      "n_cycles": 744,
+      "cv_ok": 726
+    },
+    "MATR_b2c6": {
+      "n_cycles": 544,
+      "cv_ok": 529
+    },
+    "MATR_b3c0": {
+      "n_cycles": 1007,
+      "cv_ok": 1007
+    },
+    "MATR_b3c1": {
+      "n_cycles": 1061,
+      "cv_ok": 1061
+    },
+    "MATR_b3c11": {
+      "n_cycles": 815,
+      "cv_ok": 815
+    },
+    "MATR_b3c10": {
+      "n_cycles": 1076,
+      "cv_ok": 1076
+    },
+    "MATR_b3c12": {
+      "n_cycles": 930,
+      "cv_ok": 930
+    },
+    "MATR_b3c13": {
+      "n_cycles": 814,
+      "cv_ok": 814
+    },
+    "MATR_b3c14": {
+      "n_cycles": 856,
+      "cv_ok": 856
+    },
+    "MATR_b3c15": {
+      "n_cycles": 874,
+      "cv_ok": 874
+    },
+    "MATR_b3c18": {
+      "n_cycles": 1144,
+      "cv_ok": 1144
+    },
+    "MATR_b3c16": {
+      "n_cycles": 1636,
+      "cv_ok": 1636
+    },
+    "MATR_b3c17": {
+      "n_cycles": 1313,
+      "cv_ok": 1313
+    },
+    "MATR_b3c19": {
+      "n_cycles": 1153,
+      "cv_ok": 1153
+    },
+    "MATR_b3c20": {
+      "n_cycles": 811,
+      "cv_ok": 811
+    },
+    "MATR_b3c21": {
+      "n_cycles": 770,
+      "cv_ok": 770
+    },
+    "MATR_b3c22": {
+      "n_cycles": 1000,
+      "cv_ok": 1000
+    },
+    "MATR_b3c2": {
+      "n_cycles": 1265,
+      "cv_ok": 1265
+    },
+    "MATR_b3c24": {
+      "n_cycles": 823,
+      "cv_ok": 823
+    },
+    "MATR_b3c25": {
+      "n_cycles": 987,
+      "cv_ok": 987
+    },
+    "MATR_b3c26": {
+      "n_cycles": 1026,
+      "cv_ok": 1026
+    },
+    "MATR_b3c27": {
+      "n_cycles": 848,
+      "cv_ok": 848
+    },
+    "MATR_b3c28": {
+      "n_cycles": 539,
+      "cv_ok": 539
+    },
+    "MATR_b3c23": {
+      "n_cycles": 2188,
+      "cv_ok": 2188
+    },
+    "MATR_b3c29": {
+      "n_cycles": 856,
+      "cv_ok": 856
+    },
+    "MATR_b3c30": {
+      "n_cycles": 933,
+      "cv_ok": 933
+    },
+    "MATR_b3c3": {
+      "n_cycles": 1113,
+      "cv_ok": 1113
+    },
+    "MATR_b3c31": {
+      "n_cycles": 729,
+      "cv_ok": 729
+    },
+    "MATR_b3c35": {
+      "n_cycles": 1091,
+      "cv_ok": 1091
+    },
+    "MATR_b3c34": {
+      "n_cycles": 1156,
+      "cv_ok": 1156
+    },
+    "MATR_b3c33": {
+      "n_cycles": 1282,
+      "cv_ok": 1282
+    },
+    "MATR_b3c32": {
+      "n_cycles": 2236,
+      "cv_ok": 2236
+    },
+    "MATR_b3c36": {
+      "n_cycles": 921,
+      "cv_ok": 921
+    },
+    "MATR_b3c39": {
+      "n_cycles": 1154,
+      "cv_ok": 1154
+    },
+    "MATR_b3c4": {
+      "n_cycles": 1046,
+      "cv_ok": 1046
+    },
+    "MATR_b3c38": {
+      "n_cycles": 1933,
+      "cv_ok": 1932
+    },
+    "MATR_b3c37": {
+      "n_cycles": 1388,
+      "cv_ok": 1379
+    },
+    "MATR_b3c40": {
+      "n_cycles": 794,
+      "cv_ok": 794
+    },
+    "MATR_b3c41": {
+      "n_cycles": 784,
+      "cv_ok": 784
+    },
+    "MATR_b3c43": {
+      "n_cycles": 1044,
+      "cv_ok": 1044
+    },
+    "MATR_b3c44": {
+      "n_cycles": 938,
+      "cv_ok": 938
+    },
+    "MATR_b3c42": {
+      "n_cycles": 1640,
+      "cv_ok": 1640
+    },
+    "MATR_b3c5": {
+      "n_cycles": 826,
+      "cv_ok": 826
+    },
+    "MATR_b3c6": {
+      "n_cycles": 665,
+      "cv_ok": 665
+    },
+    "MATR_b3c45": {
+      "n_cycles": 1799,
+      "cv_ok": 1799
+    },
+    "MATR_b3c8": {
+      "n_cycles": 826,
+      "cv_ok": 826
+    },
+    "MATR_b3c9": {
+      "n_cycles": 1037,
+      "cv_ok": 1037
+    },
+    "MATR_b3c7": {
+      "n_cycles": 1834,
+      "cv_ok": 1834
+    },
+    "MATR_b4c0": {
+      "n_cycles": 982,
+      "cv_ok": 982
+    },
+    "MATR_b4c1": {
+      "n_cycles": 861,
+      "cv_ok": 861
+    },
+    "MATR_b4c10": {
+      "n_cycles": 1082,
+      "cv_ok": 1082
+    },
+    "MATR_b4c12": {
+      "n_cycles": 898,
+      "cv_ok": 898
+    },
+    "MATR_b4c11": {
+      "n_cycles": 930,
+      "cv_ok": 930
+    },
+    "MATR_b4c13": {
+      "n_cycles": 869,
+      "cv_ok": 869
+    },
+    "MATR_b4c14": {
+      "n_cycles": 767,
+      "cv_ok": 767
+    },
+    "MATR_b4c15": {
+      "n_cycles": 871,
+      "cv_ok": 871
+    },
+    "MATR_b4c16": {
+      "n_cycles": 983,
+      "cv_ok": 983
+    },
+    "MATR_b4c17": {
+      "n_cycles": 930,
+      "cv_ok": 930
+    },
+    "MATR_b4c18": {
+      "n_cycles": 1057,
+      "cv_ok": 1057
+    },
+    "MATR_b4c2": {
+      "n_cycles": 784,
+      "cv_ok": 784
+    },
+    "MATR_b4c20": {
+      "n_cycles": 804,
+      "cv_ok": 804
+    },
+    "MATR_b4c19": {
+      "n_cycles": 1111,
+      "cv_ok": 1111
+    },
+    "MATR_b4c22": {
+      "n_cycles": 745,
+      "cv_ok": 745
+    },
+    "MATR_b4c21": {
+      "n_cycles": 903,
+      "cv_ok": 903
+    },
+    "MATR_b4c23": {
+      "n_cycles": 1094,
+      "cv_ok": 1094
+    },
+    "MATR_b4c25": {
+      "n_cycles": 567,
+      "cv_ok": 567
+    },
+    "MATR_b4c24": {
+      "n_cycles": 1115,
+      "cv_ok": 1115
+    },
+    "MATR_b4c26": {
+      "n_cycles": 579,
+      "cv_ok": 579
+    },
+    "MATR_b4c27": {
+      "n_cycles": 563,
+      "cv_ok": 563
+    },
+    "MATR_b4c28": {
+      "n_cycles": 882,
+      "cv_ok": 882
+    },
+    "MATR_b4c3": {
+      "n_cycles": 911,
+      "cv_ok": 911
+    },
+    "MATR_b4c29": {
+      "n_cycles": 956,
+      "cv_ok": 956
+    },
+    "MATR_b4c30": {
+      "n_cycles": 719,
+      "cv_ok": 719
+    },
+    "MATR_b4c33": {
+      "n_cycles": 530,
+      "cv_ok": 530
+    },
+    "MATR_b4c31": {
+      "n_cycles": 832,
+      "cv_ok": 832
+    },
+    "MATR_b4c32": {
+      "n_cycles": 839,
+      "cv_ok": 839
+    },
+    "MATR_b4c34": {
+      "n_cycles": 997,
+      "cv_ok": 997
+    },
+    "MATR_b4c36": {
+      "n_cycles": 713,
+      "cv_ok": 713
+    },
+    "MATR_b4c35": {
+      "n_cycles": 1131,
+      "cv_ok": 1131
+    },
+    "MATR_b4c37": {
+      "n_cycles": 1005,
+      "cv_ok": 1005
+    },
+    "MATR_b4c39": {
+      "n_cycles": 761,
+      "cv_ok": 761
+    },
+    "MATR_b4c38": {
+      "n_cycles": 1230,
+      "cv_ok": 1230
+    },
+    "MATR_b4c4": {
+      "n_cycles": 912,
+      "cv_ok": 912
+    },
+    "MATR_b4c40": {
+      "n_cycles": 1122,
+      "cv_ok": 1122
+    },
+    "MATR_b4c41": {
+      "n_cycles": 997,
+      "cv_ok": 997
+    },
+    "MATR_b4c42": {
+      "n_cycles": 915,
+      "cv_ok": 915
+    },
+    "MATR_b4c43": {
+      "n_cycles": 951,
+      "cv_ok": 951
+    },
+    "MATR_b4c44": {
+      "n_cycles": 1077,
+      "cv_ok": 1077
+    },
+    "MATR_b4c7": {
+      "n_cycles": 562,
+      "cv_ok": 562
+    },
+    "MATR_b4c6": {
+      "n_cycles": 777,
+      "cv_ok": 777
+    },
+    "MATR_b4c5": {
+      "n_cycles": 1067,
+      "cv_ok": 1067
+    },
+    "MATR_b4c9": {
+      "n_cycles": 529,
+      "cv_ok": 529
+    },
+    "MATR_b4c8": {
+      "n_cycles": 718,
+      "cv_ok": 718
+    }
+  }
+}

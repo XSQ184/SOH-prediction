@@ -1,0 +1,341 @@
+{
+  "n_cells": 180,
+  "n_cycles": 154231,
+  "structure_valid": 154231,
+  "cv_window_ok": 153338,
+  "v_window_ok": 152497,
+  "feature_valid": 153338,
+  "n_time_glitch_cycles": 832,
+  "n_time_glitch_dropped_total": 832,
+  "feature_coverage": {
+    "CCCT": {
+      "nonnull": 154223,
+      "frac": 0.9999
+    },
+    "CVCT": {
+      "nonnull": 154223,
+      "frac": 0.9999
+    },
+    "FST": {
+      "nonnull": 92940,
+      "frac": 0.6026
+    },
+    "TCT": {
+      "nonnull": 154231,
+      "frac": 1.0
+    },
+    "CVCT_ratio": {
+      "nonnull": 154219,
+      "frac": 0.9999
+    },
+    "tau_CV": {
+      "nonnull": 153350,
+      "frac": 0.9943
+    },
+    "I50": {
+      "nonnull": 153842,
+      "frac": 0.9975
+    },
+    "t10": {
+      "nonnull": 152541,
+      "frac": 0.989
+    },
+    "dI0": {
+      "nonnull": 153832,
+      "frac": 0.9974
+    },
+    "I350_ratio": {
+      "nonnull": 135881,
+      "frac": 0.881
+    },
+    "dVdt_345_360": {
+      "nonnull": 149819,
+      "frac": 0.9714
+    },
+    "dV_10s": {
+      "nonnull": 153700,
+      "frac": 0.9966
+    },
+    "dT_CV": {
+      "nonnull": 153842,
+      "frac": 0.9975
+    },
+    "T_mean": {
+      "nonnull": 153920,
+      "frac": 0.998
+    },
+    "T_max": {
+      "nonnull": 153920,
+      "frac": 0.998
+    },
+    "dTdt_max": {
+      "nonnull": 153868,
+      "frac": 0.9976
+    },
+    "t50": {
+      "nonnull": 153826,
+      "frac": 0.9974
+    },
+    "auc_y": {
+      "nonnull": 153842,
+      "frac": 0.9975
+    },
+    "beta": {
+      "nonnull": 153640,
+      "frac": 0.9962
+    }
+  },
+  "feature_coverage_by_split": {
+    "test": {
+      "CCCT": {
+        "nonnull": 29834,
+        "frac": 1.0
+      },
+      "CVCT": {
+        "nonnull": 29834,
+        "frac": 1.0
+      },
+      "FST": {
+        "nonnull": 17802,
+        "frac": 0.5967
+      },
+      "TCT": {
+        "nonnull": 29835,
+        "frac": 1.0
+      },
+      "CVCT_ratio": {
+        "nonnull": 29834,
+        "frac": 1.0
+      },
+      "tau_CV": {
+        "nonnull": 29643,
+        "frac": 0.9936
+      },
+      "I50": {
+        "nonnull": 29746,
+        "frac": 0.997
+      },
+      "t10": {
+        "nonnull": 29480,
+        "frac": 0.9881
+      },
+      "dI0": {
+        "nonnull": 29745,
+        "frac": 0.997
+      },
+      "I350_ratio": {
+        "nonnull": 25730,
+        "frac": 0.8624
+      },
+      "dVdt_345_360": {
+        "nonnull": 28455,
+        "frac": 0.9537
+      },
+      "dV_10s": {
+        "nonnull": 29694,
+        "frac": 0.9953
+      },
+      "dT_CV": {
+        "nonnull": 29746,
+        "frac": 0.997
+      },
+      "T_mean": {
+        "nonnull": 29768,
+        "frac": 0.9978
+      },
+      "T_max": {
+        "nonnull": 29768,
+        "frac": 0.9978
+      },
+      "dTdt_max": {
+        "nonnull": 29760,
+        "frac": 0.9975
+      },
+      "t50": {
+        "nonnull": 29746,
+        "frac": 0.997
+      },
+      "auc_y": {
+        "nonnull": 29746,
+        "frac": 0.997
+      },
+      "beta": {
+        "nonnull": 29706,
+        "frac": 0.9957
+      }
+    },
+    "train": {
+      "CCCT": {
+        "nonnull": 90984,
+        "frac": 0.9999
+      },
+      "CVCT": {
+        "nonnull": 90984,
+        "frac": 0.9999
+      },
+      "FST": {
+        "nonnull": 54981,
+        "frac": 0.6043
+      },
+      "TCT": {
+        "nonnull": 90989,
+        "frac": 1.0
+      },
+      "CVCT_ratio": {
+        "nonnull": 90981,
+        "frac": 0.9999
+      },
+      "tau_CV": {
+        "nonnull": 90443,
+        "frac": 0.994
+      },
+      "I50": {
+        "nonnull": 90746,
+        "frac": 0.9973
+      },
+      "t10": {
+        "nonnull": 90021,
+        "frac": 0.9894
+      },
+      "dI0": {
+        "nonnull": 90737,
+        "frac": 0.9972
+      },
+      "I350_ratio": {
+        "nonnull": 80455,
+        "frac": 0.8842
+      },
+      "dVdt_345_360": {
+        "nonnull": 88763,
+        "frac": 0.9755
+      },
+      "dV_10s": {
+        "nonnull": 90663,
+        "frac": 0.9964
+      },
+      "dT_CV": {
+        "nonnull": 90746,
+        "frac": 0.9973
+      },
+      "T_mean": {
+        "nonnull": 90795,
+        "frac": 0.9979
+      },
+      "T_max": {
+        "nonnull": 90795,
+        "frac": 0.9979
+      },
+      "dTdt_max": {
+        "nonnull": 90764,
+        "frac": 0.9975
+      },
+      "t50": {
+        "nonnull": 90730,
+        "frac": 0.9972
+      },
+      "auc_y": {
+        "nonnull": 90746,
+        "frac": 0.9973
+      },
+      "beta": {
+        "nonnull": 90620,
+        "frac": 0.9959
+      }
+    },
+    "val": {
+      "CCCT": {
+        "nonnull": 33405,
+        "frac": 0.9999
+      },
+      "CVCT": {
+        "nonnull": 33405,
+        "frac": 0.9999
+      },
+      "FST": {
+        "nonnull": 20157,
+        "frac": 0.6034
+      },
+      "TCT": {
+        "nonnull": 33407,
+        "frac": 1.0
+      },
+      "CVCT_ratio": {
+        "nonnull": 33404,
+        "frac": 0.9999
+      },
+      "tau_CV": {
+        "nonnull": 33264,
+        "frac": 0.9957
+      },
+      "I50": {
+        "nonnull": 33350,
+        "frac": 0.9983
+      },
+      "t10": {
+        "nonnull": 33040,
+        "frac": 0.989
+      },
+      "dI0": {
+        "nonnull": 33350,
+        "frac": 0.9983
+      },
+      "I350_ratio": {
+        "nonnull": 29696,
+        "frac": 0.8889
+      },
+      "dVdt_345_360": {
+        "nonnull": 32601,
+        "frac": 0.9759
+      },
+      "dV_10s": {
+        "nonnull": 33343,
+        "frac": 0.9981
+      },
+      "dT_CV": {
+        "nonnull": 33350,
+        "frac": 0.9983
+      },
+      "T_mean": {
+        "nonnull": 33357,
+        "frac": 0.9985
+      },
+      "T_max": {
+        "nonnull": 33357,
+        "frac": 0.9985
+      },
+      "dTdt_max": {
+        "nonnull": 33344,
+        "frac": 0.9981
+      },
+      "t50": {
+        "nonnull": 33350,
+        "frac": 0.9983
+      },
+      "auc_y": {
+        "nonnull": 33350,
+        "frac": 0.9983
+      },
+      "beta": {
+        "nonnull": 33314,
+        "frac": 0.9972
+      }
+    }
+  },
+  "cv_window_ok_by_split": {
+    "test": {
+      "n": 29835,
+      "cv_ok": 29619,
+      "frac": 0.9928
+    },
+    "train": {
+      "n": 90989,
+      "cv_ok": 90470,
+      "frac": 0.9943
+    },
+    "val": {
+      "n": 33407,
+      "cv_ok": 33249,
+      "frac": 0.9953
+    }
+  }
+}

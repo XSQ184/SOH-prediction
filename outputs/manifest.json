@@ -1,0 +1,76 @@
+{
+  "labels_path": "D:\\Research\\batteryml_soh\\soh_labels.csv",
+  "generated_from": "D:\\Research\\BatteryML\\data\\processed\\MATR",
+  "script": "D:\\SOH\\src\\data\\build_labels.py",
+  "q_nom_Ah": 1.1,
+  "n_rows": 154231,
+  "n_cells": 180,
+  "label_valid": 154227,
+  "label_invalid": 4,
+  "invalid_reasons": {
+    "Qd_gt_1.15Ah": 4
+  },
+  "time_glitch_cycles": 574,
+  "time_glitch_severe_cycles": 0,
+  "soh_valid_min": 0.2281733272727272,
+  "soh_valid_max": 0.9998227272727273,
+  "columns": [
+    "cell_id",
+    "batch",
+    "cycle_number",
+    "cycle_index",
+    "Qd_Ah",
+    "Qc_Ah",
+    "Qc_Qd_ratio",
+    "Qnom_Ah",
+    "SOH",
+    "SOH_pct",
+    "n_samples",
+    "time_max_min",
+    "discharge_samples",
+    "time_glitch",
+    "time_negative_steps",
+    "time_glitch_severe",
+    "label_valid",
+    "label_invalid_reason",
+    "source_file"
+  ],
+  "per_batch": [
+    {
+      "batch": "b1",
+      "cells": 46,
+      "rows": 42158,
+      "label_valid": 42156
+    },
+    {
+      "batch": "b2",
+      "cells": 43,
+      "rows": 21484,
+      "label_valid": 21482
+    },
+    {
+      "batch": "b3",
+      "cells": 46,
+      "rows": 50961,
+      "label_valid": 50961
+    },
+    {
+      "batch": "b4",
+      "cells": 45,
+      "rows": 39628,
+      "label_valid": 39628
+    }
+  ],
+  "checks": {
+    "n_rows_154231_expected": true,
+    "n_cells_180_expected": true,
+    "no_duplicate_cell_cycle": true,
+    "all_cells_have_valid_label": true,
+    "soh_in_0_1": true
+  },
+  "sha256_csv": "ac1ebe934487a2497f6cea947bee483bd0e3151ce717b367096e4f6b8bc2584d",
+  "size_bytes_csv": 25164133,
+  "gzip_path": "D:\\SOH\\outputs\\soh_labels.csv.gz",
+  "sha256_gz": "ac39f4d9be3ed5fb890b2f2caea111b98506f8b7b6e556dad71be70bb1b8d92a",
+  "size_bytes_gz": 6217787
+}

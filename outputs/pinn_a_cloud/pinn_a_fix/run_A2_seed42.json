@@ -1,0 +1,112 @@
+{
+  "ablation": "A2",
+  "seed": 42,
+  "config": {
+    "seed": 42,
+    "data": {
+      "features": "outputs/features.csv",
+      "split": "outputs/split.json",
+      "split_column": "split",
+      "group_column": "cell_id",
+      "filter": [
+        "label_valid",
+        "model_eligible",
+        "cv_window_ok"
+      ]
+    },
+    "features": {
+      "names": [
+        "CCCT",
+        "CVCT",
+        "TCT",
+        "CVCT_ratio",
+        "t50",
+        "I50",
+        "auc_y",
+        "beta",
+        "dT_CV",
+        "dTdt_max"
+      ],
+      "log1p": [
+        "CCCT",
+        "CVCT",
+        "TCT",
+        "t50",
+        "auc_y",
+        "beta"
+      ],
+      "standardize": true,
+      "missing_strategy": "train_median"
+    },
+    "model": {
+      "hidden": [
+        64,
+        64,
+        32
+      ],
+      "dropout": 0.1
+    },
+    "training": {
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 16,
+      "chunk_len": 32,
+      "stride": 16,
+      "epochs": 300,
+      "data_huber_delta": 0.01,
+      "scheduler": "ReduceLROnPlateau",
+      "patience": 40,
+      "monitor": "val_MAE"
+    },
+    "physics": {
+      "ratio": 0.1,
+      "lambda_mono": 0.02,
+      "lambda_smooth": 0.02,
+      "lambda_ode": 0.02,
+      "lambda_range": 0.01,
+      "lambda_init": 0.01,
+      "eps_mono": 0.002,
+      "sigma_fade": "auto",
+      "warmup_epochs": 2,
+      "ramp_epochs": 15
+    },
+    "outputs": {
+      "dir": "outputs/pinn_a_fix"
+    }
+  },
+  "physics_effective": {
+    "ratio": 0.1,
+    "lambda_mono": 0.02,
+    "lambda_smooth": 0.0,
+    "lambda_ode": 0.02,
+    "lambda_range": 0.01,
+    "lambda_init": 0.01,
+    "eps_mono": 0.002,
+    "sigma_fade": 0.00012199999999995548,
+    "warmup_epochs": 2,
+    "ramp_epochs": 15
+  },
+  "lam_eff": {
+    "mono": 7.74482483133432e-08,
+    "smooth": 0.0,
+    "ode": 5.3502352913866287e-08,
+    "range": 419681.4258940712
+  },
+  "lam_scales": {
+    "mono": 5.4188627249012455,
+    "smooth": 11421.070727539065,
+    "ode": 7.8441676494063435,
+    "range": 1e-12
+  },
+  "n_params": 7010,
+  "best_epoch": 22,
+  "best_val_MAE_pp": 0.4422520399093628,
+  "sigma_fade": 0.00012199999999995548,
+  "train_time_s": 245.4,
+  "device": "cuda",
+  "features": [
+    "outputs/features.csv"
+  ],
+  "seeds": 42
+}

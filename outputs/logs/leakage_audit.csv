@@ -1,0 +1,11 @@
+feature,definition,window,capacity_derived,available_at_estimation,uses_discharge,uses_future
+CCCT,final CC duration before 3.60 V,final charge / CV 3.60 V,False,True,False,False
+CVCT,3.60 V CV duration,final charge / CV 3.60 V,False,True,False,False
+TCT,total final charge duration,final charge / CV 3.60 V,False,True,False,False
+CVCT_ratio,CVCT / TCT,final charge / CV 3.60 V,False,True,False,False
+t50,time for CV current to decay to 0.5 I0,final charge / CV 3.60 V,False,True,False,False
+I50,I/I0 at half CV time,final charge / CV 3.60 V,False,True,False,False
+auc_y,area under I/I0 vs normalized time,final charge / CV 3.60 V,False,True,False,False
+beta,stretched-exponential slope of CV decay,final charge / CV 3.60 V,False,True,False,False
+dT_CV,temperature change during CV,final charge / CV 3.60 V,False,True,False,False
+dTdt_max,max temperature rise rate,final charge / CV 3.60 V,False,True,False,False

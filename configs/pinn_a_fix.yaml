@@ -1,0 +1,49 @@
+# PINN-A 修正实验配置（第一轮发现物理项压崩验证集后调整）
+# 变更：warmup 10→2、ramp 20→15、patience 20→40、epochs 300；物理权重整体降 10 倍
+seed: 42
+
+data:
+  features: outputs/features.csv
+  split: outputs/split.json
+  split_column: split
+  group_column: cell_id
+  filter: [label_valid, model_eligible, cv_window_ok]
+
+features:
+  names: [CCCT, CVCT, TCT, CVCT_ratio, t50, I50, auc_y, beta, dT_CV, dTdt_max]
+  log1p: [CCCT, CVCT, TCT, t50, auc_y, beta]
+  standardize: true
+  missing_strategy: train_median
+
+model:
+  hidden: [64, 64, 32]
+  dropout: 0.1
+
+training:
+  optimizer: AdamW
+  lr: 0.001
+  weight_decay: 0.0001
+  batch_size: 16
+  chunk_len: 32
+  stride: 16
+  epochs: 300
+  data_huber_delta: 0.01
+  scheduler: ReduceLROnPlateau
+  patience: 40
+  monitor: val_MAE
+
+physics:
+  # 归一化后各项 O(1)；λ 取值仅作开关（>0 即启用），实际权重由 warmup 残差自适应决定
+  ratio: 0.1
+  lambda_mono: 0.02
+  lambda_smooth: 0.02
+  lambda_ode: 0.02
+  lambda_range: 0.01
+  lambda_init: 0.01
+  eps_mono: 0.002
+  sigma_fade: auto
+  warmup_epochs: 2
+  ramp_epochs: 15
+
+outputs:
+  dir: outputs/pinn_a_fix

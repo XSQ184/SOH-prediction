@@ -1,0 +1,32 @@
+    model                        label panel          input                   physics  n_seeds  MAE_pp_mean  MAE_pp_std  RMSE_pp_mean  RMSE_pp_std  R2_mean   R2_std  MAE_macro_pp_mean  MAE_macro_pp_std  worst_cell_MAE_pp_mean  worst_cell_MAE_pp_std  bias_pp_mean     n  n_cells
+    Ridge                        Ridge     A          10 HI                      none        1     1.917529    0.000000      3.661988     0.000000 0.615665 0.000000           2.194115          0.000000               11.443896               0.000000     -0.642688 29602       36
+       RF             RF (3-seed ens.)     A          10 HI                      none        1     0.338941    0.000000      1.288636     0.000000 0.952408 0.000000           0.389974          0.000000                2.265122               0.000000     -0.070282 29602       36
+      MLP       MLP / A5 (physics off)     A          10 HI                      none        1     0.463864    0.000000      1.550364     0.000000 0.931112 0.000000           0.546726          0.000000                3.164984               0.000000     -0.228058 29602       36
+   PINN-A        PINN-A (fix, 3 seeds)     A          10 HI     mono+smooth+ODE+range        3     0.403520    0.021035      1.371655     0.018680 0.946068 0.001462           0.475043          0.028019                3.024142               0.008910     -0.145771 29602       36
+PINN-A-v1 PINN-A v1 protocol (3 seeds)     A          10 HI     mono+smooth+ODE+range        3     0.509133    0.030833      1.738230     0.119717 0.912995 0.012051           0.637366          0.040659                4.687229               0.393569     -0.203036 29602       36
+      CNN        1D-CNN / N2 (3 seeds)     B CV seq + 10 HI                      none        3     0.370731    0.009894      1.361827     0.029687 0.946823 0.002335           0.427181          0.010960                2.840338               0.081046     -0.105647 29602       36
+   PINN             PINN (3 seeds)     B CV seq + 10 HI rec+mono+smooth+ODE+range        3     0.340516    0.014795      1.281085     0.020311 0.952952 0.001499           0.394553          0.018946                2.750308               0.150229     -0.088595 29602       36
+
+--- ablation ---
+family ablation   MAE_pp  dMAE_vs_ref_pp  dRMSE_vs_ref_pp
+     A       A0 0.430906        0.000000         0.000000
+     A       A1 0.448482        0.017576         0.056696
+     A       A2 0.430971        0.000065         0.010198
+     A       A3 0.430389       -0.000517         0.000115
+     A       A4 0.430906        0.000000         0.000000
+     A       A5 0.463864        0.032958         0.162534
+     B       B1 0.327825        0.000000         0.000000
+     B       B2 0.327009       -0.000816         0.002701
+     B       B3 0.354956        0.027131         0.052711
+     B       B5 0.384887        0.057061         0.075946
+
+--- bootstrap ---
+               comparison  delta_MAE_pp  ci95_low  ci95_high  p_value
+             PINN-A vs RF      0.085068 -0.001604   0.202101     0.06
+       PINN-A vs MLP (A5)     -0.071683 -0.099574  -0.043682     0.00
+       PINN vs CNN (N2)     -0.032628 -0.044994  -0.021635     0.00
+             PINN vs RF      0.004579 -0.056659   0.065315     0.87
+         PINN vs PINN-A     -0.080489 -0.147247  -0.037958     0.00
+PINN-A fix vs v1 protocol     -0.162323 -0.355035  -0.028709     0.00
+
+Wrote D:\SOH\outputs\pinn_analysis

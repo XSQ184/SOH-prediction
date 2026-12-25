@@ -1,0 +1,39 @@
+# --- generated data / large artifacts ---
+data/raw/
+data/interim/
+data/processed/
+outputs/*.csv
+!outputs/predictions.csv
+!outputs/metrics.csv
+!outputs/metrics_per_cell.csv
+!outputs/metrics_by_soh_bin.csv
+!outputs/metrics_by_batch.csv
+outputs/*.parquet
+outputs/cv_sequences*/
+outputs/forecast_100_30_smoke/
+checkpoints/
+
+# keep the deliverables that are small enough for the repo
+!outputs/soh_labels.csv.gz
+!outputs/manifest.json
+!outputs/split.csv
+!outputs/split.json
+!outputs/split_summary.json
+!outputs/split.sha256
+
+# --- python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+
+# --- editor / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- submit deliverables: PPT p.87 CSVs (override outputs/*.csv ignore above) ---
+!outputs/soh_labels.csv
+!outputs/features.csv

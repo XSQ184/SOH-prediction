@@ -1,0 +1,122 @@
+[
+  {
+    "model": "ridge",
+    "split": "val",
+    "seed": "deterministic",
+    "n_samples": 33231,
+    "n_cells": 39,
+    "MAE_pp": 1.5812,
+    "RMSE_pp": 3.3686,
+    "R2": 0.7752,
+    "MAE_macro_pp": 1.6564,
+    "worst_cell_MAE_pp": 8.1369
+  },
+  {
+    "model": "rf",
+    "split": "val",
+    "seed": 42,
+    "n_samples": 33231,
+    "n_cells": 39,
+    "MAE_pp": 0.3411,
+    "RMSE_pp": 1.6285,
+    "R2": 0.9474,
+    "MAE_macro_pp": 0.4095,
+    "worst_cell_MAE_pp": 3.2611
+  },
+  {
+    "model": "rf",
+    "split": "val",
+    "seed": 43,
+    "n_samples": 33231,
+    "n_cells": 39,
+    "MAE_pp": 0.3418,
+    "RMSE_pp": 1.6308,
+    "R2": 0.9473,
+    "MAE_macro_pp": 0.4106,
+    "worst_cell_MAE_pp": 3.2488
+  },
+  {
+    "model": "rf",
+    "split": "val",
+    "seed": 44,
+    "n_samples": 33231,
+    "n_cells": 39,
+    "MAE_pp": 0.3404,
+    "RMSE_pp": 1.6191,
+    "R2": 0.9481,
+    "MAE_macro_pp": 0.4083,
+    "worst_cell_MAE_pp": 3.2338
+  },
+  {
+    "model": "rf_ensemble",
+    "split": "val",
+    "seed": "avg",
+    "n_samples": 33231,
+    "n_cells": 39,
+    "MAE_pp": 0.341,
+    "RMSE_pp": 1.6257,
+    "R2": 0.9476,
+    "MAE_macro_pp": 0.4093,
+    "worst_cell_MAE_pp": 3.2478
+  },
+  {
+    "model": "ridge",
+    "split": "test",
+    "seed": "deterministic",
+    "n_samples": 29602,
+    "n_cells": 36,
+    "MAE_pp": 1.9175,
+    "RMSE_pp": 3.662,
+    "R2": 0.6157,
+    "MAE_macro_pp": 2.1941,
+    "worst_cell_MAE_pp": 11.4439
+  },
+  {
+    "model": "rf",
+    "split": "test",
+    "seed": 42,
+    "n_samples": 29602,
+    "n_cells": 36,
+    "MAE_pp": 0.3381,
+    "RMSE_pp": 1.2867,
+    "R2": 0.9525,
+    "MAE_macro_pp": 0.3889,
+    "worst_cell_MAE_pp": 2.2421
+  },
+  {
+    "model": "rf",
+    "split": "test",
+    "seed": 43,
+    "n_samples": 29602,
+    "n_cells": 36,
+    "MAE_pp": 0.3415,
+    "RMSE_pp": 1.2966,
+    "R2": 0.9518,
+    "MAE_macro_pp": 0.3932,
+    "worst_cell_MAE_pp": 2.3017
+  },
+  {
+    "model": "rf",
+    "split": "test",
+    "seed": 44,
+    "n_samples": 29602,
+    "n_cells": 36,
+    "MAE_pp": 0.3379,
+    "RMSE_pp": 1.2847,
+    "R2": 0.9527,
+    "MAE_macro_pp": 0.3887,
+    "worst_cell_MAE_pp": 2.2523
+  },
+  {
+    "model": "rf_ensemble",
+    "split": "test",
+    "seed": "avg",
+    "n_samples": 29602,
+    "n_cells": 36,
+    "MAE_pp": 0.3389,
+    "RMSE_pp": 1.2886,
+    "R2": 0.9524,
+    "MAE_macro_pp": 0.39,
+    "worst_cell_MAE_pp": 2.2651
+  }
+]

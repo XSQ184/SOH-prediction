@@ -1,0 +1,8 @@
+# 数据路径约定（PLAN §3.2）
+# 大文件不复制进仓库：原始 MATR 预处理数据由 BatteryML 提供
+matr_processed: "D:/Research/BatteryML/data/processed/MATR"
+labels: "D:/Research/batteryml_soh/soh_labels.csv"
+features: "outputs/features.csv"
+split: "outputs/split.json"
+q_nom_ah: 1.1
+time_unit: "min"          # 字段名 time_in_s，实际是分钟；代码内统一 ×60

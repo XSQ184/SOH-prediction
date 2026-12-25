@@ -1,0 +1,306 @@
+{
+  "experiment": "soh_ridge_rf_baseline",
+  "created": "2026-12-11T07:31:51",
+  "ppt_page": 83,
+  "git_commit": "13fe16fa589dc2b620c22b87719c9f27975d7839",
+  "task": "未见电芯的 cycle-level SOH 估计； SOH_k = Qd_k / 1.1 Ah；只用充电阶段 V/I/T/时间特征。\n",
+  "data": {
+    "features": "outputs/features.csv",
+    "labels": "D:/Research/batteryml_soh/soh_labels.csv",
+    "split": "outputs/split.json",
+    "sample_filter": "cv_window_ok & model_eligible & label_valid",
+    "split_unit": "battery_id",
+    "train_cells": 105,
+    "val_cells": 39,
+    "test_cells": 36,
+    "test_cells_never_used_for": [
+      "feature_selection",
+      "standardization",
+      "hyperparameter_tuning",
+      "thresholding"
+    ],
+    "features_sha256": "e86eeca316f4b1904832ca65cb6f9c1c43deb56e41b563cbca9b5a72fb3a724e",
+    "split_sha256": "bd59ae3cbbe546f346f03d028545c7d49a736cc598fa652c1f6e9479fffc0615",
+    "labels_manifest": {
+      "labels_path": "D:\\Research\\batteryml_soh\\soh_labels.csv",
+      "generated_from": "D:\\Research\\BatteryML\\data\\processed\\MATR",
+      "script": "D:\\SOH\\src\\data\\build_labels.py",
+      "q_nom_Ah": 1.1,
+      "n_rows": 154231,
+      "n_cells": 180,
+      "label_valid": 154227,
+      "label_invalid": 4,
+      "invalid_reasons": {
+        "Qd_gt_1.15Ah": 4
+      },
+      "time_glitch_cycles": 574,
+      "time_glitch_severe_cycles": 0,
+      "soh_valid_min": 0.2281733272727272,
+      "soh_valid_max": 0.9998227272727273,
+      "columns": [
+        "cell_id",
+        "batch",
+        "cycle_number",
+        "cycle_index",
+        "Qd_Ah",
+        "Qc_Ah",
+        "Qc_Qd_ratio",
+        "Qnom_Ah",
+        "SOH",
+        "SOH_pct",
+        "n_samples",
+        "time_max_min",
+        "discharge_samples",
+        "time_glitch",
+        "time_negative_steps",
+        "time_glitch_severe",
+        "label_valid",
+        "label_invalid_reason",
+        "source_file"
+      ],
+      "per_batch": [
+        {
+          "batch": "b1",
+          "cells": 46,
+          "rows": 42158,
+          "label_valid": 42156
+        },
+        {
+          "batch": "b2",
+          "cells": 43,
+          "rows": 21484,
+          "label_valid": 21482
+        },
+        {
+          "batch": "b3",
+          "cells": 46,
+          "rows": 50961,
+          "label_valid": 50961
+        },
+        {
+          "batch": "b4",
+          "cells": 45,
+          "rows": 39628,
+          "label_valid": 39628
+        }
+      ],
+      "checks": {
+        "n_rows_154231_expected": true,
+        "n_cells_180_expected": true,
+        "no_duplicate_cell_cycle": true,
+        "all_cells_have_valid_label": true,
+        "soh_in_0_1": true
+      },
+      "sha256_csv": "ac1ebe934487a2497f6cea947bee483bd0e3151ce717b367096e4f6b8bc2584d",
+      "size_bytes_csv": 25164133,
+      "gzip_path": "D:\\SOH\\outputs\\soh_labels.csv.gz",
+      "sha256_gz": "ac39f4d9be3ed5fb890b2f2caea111b98506f8b7b6e556dad71be70bb1b8d92a",
+      "size_bytes_gz": 6217787
+    }
+  },
+  "features": {
+    "list": [
+      "CCCT",
+      "CVCT",
+      "TCT",
+      "CVCT_ratio",
+      "t50",
+      "I50",
+      "auc_y",
+      "beta",
+      "dT_CV",
+      "dTdt_max"
+    ],
+    "log1p": [
+      "CCCT",
+      "CVCT",
+      "TCT",
+      "t50",
+      "auc_y",
+      "beta"
+    ],
+    "standardize": true,
+    "fit_scope": "train_only",
+    "missing_strategy": "train_median"
+  },
+  "sample_counts": {
+    "n_train": 90421,
+    "n_val": 33231,
+    "n_train_cells": 105,
+    "n_val_cells": 39
+  },
+  "models": {
+    "ridge": {
+      "role": "linear public baseline",
+      "loss": "squared_error + alpha * L2",
+      "solver": "auto (SVD/Cholesky)",
+      "alpha_grid": [
+        "1e-5",
+        "1e-4",
+        "1e-3",
+        "1e-2",
+        "1e-1",
+        1,
+        10,
+        100
+      ],
+      "selected_alpha": 1e-05,
+      "random_seed": "deterministic",
+      "optimizer": null,
+      "learning_rate": null,
+      "batch_size": null,
+      "epochs": null,
+      "scheduler": null,
+      "early_stopping": null,
+      "dropout": null,
+      "checkpoint_selection": "min val MAE over alpha grid"
+    },
+    "rf": {
+      "role": "nonlinear public baseline",
+      "criterion": "squared_error",
+      "n_estimators": 300,
+      "search_space": {
+        "max_depth": [
+          null,
+          10
+        ],
+        "min_samples_leaf": [
+          1,
+          5
+        ],
+        "max_features": [
+          1.0
+        ]
+      },
+      "selected_params": {
+        "max_depth": null,
+        "min_samples_leaf": 5,
+        "max_features": 1.0
+      },
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "n_jobs": -1,
+      "optimizer": null,
+      "learning_rate": null,
+      "batch_size": null,
+      "epochs": null,
+      "scheduler": null,
+      "early_stopping": null,
+      "dropout": null,
+      "checkpoint_selection": "min mean val MAE over grid; 3-seed prediction average"
+    }
+  },
+  "evaluation": {
+    "label_scale": "SOH_pct (0-100)",
+    "metrics": [
+      "MAE_pp",
+      "RMSE_pp",
+      "R2",
+      "MAE_macro_pp",
+      "worst_cell_MAE_pp"
+    ],
+    "overall": "sample_weighted",
+    "macro": "cell_weighted",
+    "by_soh_bin": [
+      "<60",
+      "60-75",
+      "75-80",
+      "80-85",
+      "85-90",
+      "90-95",
+      "95-100"
+    ],
+    "test_policy": "特征、超参数、阈值全部冻结后，test 只评一次； test 不参与任何特征选择/标准化/调参。\n"
+  },
+  "ppt83_checklist": {
+    "random_seed": {
+      "ridge": "deterministic",
+      "rf": [
+        42,
+        43,
+        44
+      ]
+    },
+    "optimizer": {
+      "ridge": "N/A (closed-form)",
+      "rf": "N/A (no gradient training)"
+    },
+    "learning_rate": {
+      "ridge": "N/A",
+      "rf": "N/A"
+    },
+    "batch_size": {
+      "ridge": "N/A (full train)",
+      "rf": "N/A (bootstrap)"
+    },
+    "epochs": {
+      "ridge": "N/A",
+      "rf": "N/A"
+    },
+    "scheduler": {
+      "ridge": "N/A",
+      "rf": "N/A"
+    },
+    "early_stopping": {
+      "ridge": "N/A; alpha selected by val MAE",
+      "rf": "N/A; grid selected by val MAE"
+    },
+    "dropout": {
+      "ridge": "N/A",
+      "rf": "N/A"
+    },
+    "checkpoint_selection": {
+      "ridge": "selected_alpha",
+      "rf": "selected_params + 3-seed average"
+    },
+    "loss_function": {
+      "ridge": "squared_error + alpha*L2",
+      "rf": "squared_error (MSE criterion)"
+    }
+  },
+  "environment": {
+    "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "1.26.4",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.17.1",
+    "pyyaml": "6.0.3",
+    "matplotlib": "3.11.2"
+  },
+  "future_nn_pinn_placeholders": {
+    "note": "后续 MLP/CNN/PINN 必须在此补全以下字段",
+    "fields": [
+      "loss",
+      "optimizer",
+      "learning_rate",
+      "batch_size",
+      "epochs",
+      "scheduler",
+      "early_stopping_patience",
+      "dropout",
+      "checkpoint_selection",
+      "random_seeds"
+    ],
+    "planned": {
+      "loss": "masked Huber (delta=0.01)",
+      "optimizer": "AdamW",
+      "learning_rate": "1e-3",
+      "weight_decay": "1e-4",
+      "batch_size": 256,
+      "epochs": 200,
+      "scheduler": "ReduceLROnPlateau",
+      "early_stopping_patience": 20,
+      "dropout": 0.1,
+      "checkpoint_selection": "best val MAE",
+      "seeds": [
+        42,
+        43,
+        44
+      ]
+    }
+  }
+}

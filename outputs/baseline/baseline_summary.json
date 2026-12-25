@@ -1,0 +1,91 @@
+{
+  "config": "D:\\SOH\\configs\\features.yaml",
+  "features": [
+    "CCCT",
+    "CVCT",
+    "TCT",
+    "CVCT_ratio",
+    "t50",
+    "I50",
+    "auc_y",
+    "beta",
+    "dT_CV",
+    "dTdt_max"
+  ],
+  "n_train": 90421,
+  "n_val": 33231,
+  "n_train_cells": 105,
+  "n_val_cells": 39,
+  "ridge": {
+    "best_alpha": 1e-05,
+    "val": {
+      "n_samples": 33231,
+      "n_cells": 39,
+      "MAE_pp": 1.5812,
+      "RMSE_pp": 3.3686,
+      "R2": 0.7752,
+      "MAE_macro_pp": 1.6564,
+      "worst_cell_MAE_pp": 8.1369
+    }
+  },
+  "rf": {
+    "best_params": {
+      "max_depth": null,
+      "min_samples_leaf": 5,
+      "max_features": 1.0
+    },
+    "search": [
+      {
+        "params": {
+          "max_depth": null,
+          "min_samples_leaf": 5,
+          "max_features": 1.0
+        },
+        "mae_mean": null,
+        "mae_std": null,
+        "maes": []
+      }
+    ],
+    "per_seed": [
+      {
+        "n_samples": 33231,
+        "n_cells": 39,
+        "MAE_pp": 0.3411,
+        "RMSE_pp": 1.6285,
+        "R2": 0.9474,
+        "MAE_macro_pp": 0.4095,
+        "worst_cell_MAE_pp": 3.2611,
+        "seed": 42
+      },
+      {
+        "n_samples": 33231,
+        "n_cells": 39,
+        "MAE_pp": 0.3418,
+        "RMSE_pp": 1.6308,
+        "R2": 0.9473,
+        "MAE_macro_pp": 0.4106,
+        "worst_cell_MAE_pp": 3.2488,
+        "seed": 43
+      },
+      {
+        "n_samples": 33231,
+        "n_cells": 39,
+        "MAE_pp": 0.3404,
+        "RMSE_pp": 1.6191,
+        "R2": 0.9481,
+        "MAE_macro_pp": 0.4083,
+        "worst_cell_MAE_pp": 3.2338,
+        "seed": 44
+      }
+    ],
+    "val_ensemble": {
+      "n_samples": 33231,
+      "n_cells": 39,
+      "MAE_pp": 0.341,
+      "RMSE_pp": 1.6257,
+      "R2": 0.9476,
+      "MAE_macro_pp": 0.4093,
+      "worst_cell_MAE_pp": 3.2478
+    }
+  }
+}

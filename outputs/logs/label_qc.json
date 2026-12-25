@@ -1,0 +1,40 @@
+{
+  "data_root": "D:\\Research\\BatteryML\\data\\processed\\MATR",
+  "q_nom_Ah": 1.1,
+  "max_qd_Ah": 1.15,
+  "min_qd_Ah": 0.3,
+  "n_cells": 3,
+  "n_rows": 3157,
+  "label_valid": 3156,
+  "label_invalid": 1,
+  "time_glitch_cycles": 14,
+  "time_glitch_severe_cycles": 0,
+  "invalid_reasons": {
+    "Qd_gt_1.15Ah": 1
+  },
+  "per_cell": {
+    "MATR_b1c0": {
+      "n_cycles": 1850,
+      "label_valid": 1849,
+      "label_invalid": 1,
+      "soh_first": 0.973353818181818,
+      "soh_last": 0.8025529181818181
+    },
+    "MATR_b2c0": {
+      "n_cycles": 325,
+      "label_valid": 325,
+      "label_invalid": 0,
+      "soh_first": 0.9727764545454544,
+      "soh_last": 0.7513557272727273
+    },
+    "MATR_b4c0": {
+      "n_cycles": 982,
+      "label_valid": 982,
+      "label_invalid": 0,
+      "soh_first": 0.9462618181818181,
+      "soh_last": 0.5335607818181818
+    }
+  },
+  "soh_valid_min": 0.5335607818181818,
+  "soh_valid_max": 0.9791658181818182
+}

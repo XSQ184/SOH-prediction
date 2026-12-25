@@ -1,0 +1,59 @@
+# SOH 健康特征冻结配置（v0.2，2026-12-11）
+# 选择范围：只用 train 电芯（105 个）做覆盖/相关性/跨 batch 一致性/冗余筛选。
+# v0.1 -> v0.2 的变化：
+#   - 去掉 FST（train 覆盖率 60.7%，且 b2 与其余 batch 符号相反）
+#   - 去掉 I350_ratio（覆盖率 88.9%，低于 90% 门槛）
+#   - 去掉 tau_CV / t10 / dVdt_345_360 / dV_10s / T_max（4 个 batch 中符号一致率仅 50%）
+#   - 去掉 T_mean（总体 |rho|=0.22，b2/b4 接近 0；温度信息由 dT_CV/dTdt_max 保留）
+#   - 新增 CVCT_ratio / t50 / auc_y / beta / dTdt_max（路线 A 的自主特征）
+
+version: v0.2-2026-12-11
+label: SOH_pct          # 百分数，0-100
+split_column: split
+group_column: cell_id
+
+features:
+  - CCCT
+  - CVCT
+  - TCT
+  - CVCT_ratio
+  - t50
+  - I50
+  - auc_y
+  - beta
+  - dT_CV
+  - dTdt_max
+
+# 长尾正特征先 log1p 再标准化；负值/有界特征保持原值
+log1p:
+  - CCCT
+  - CVCT
+  - TCT
+  - t50
+  - auc_y
+  - beta
+
+standardize: true
+missing_strategy: train_median
+
+alternates:
+  - FST
+  - I350_ratio
+  - tau_CV
+  - t10
+  - dI0
+  - dVdt_345_360
+  - dV_10s
+  - T_mean
+  - T_max
+
+# 路线 A 的类别划分，用于类别消融/增量消融
+categories:
+  time: [CCCT, CVCT, TCT, CVCT_ratio, t50]
+  cv_decay: [I50, auc_y, beta]
+  thermal: [dT_CV, dTdt_max]
+
+incremental_stages:
+  stage1_core: [CCCT, CVCT, TCT, CVCT_ratio]
+  stage2_decay: [t50, I50, auc_y, beta]
+  stage3_thermal: [dT_CV, dTdt_max]

@@ -1,0 +1,196 @@
+{
+  "task": "100->30 SOH forecasting (supplementary)",
+  "history": 100,
+  "horizon": 30,
+  "seq_len": 64,
+  "features": [
+    "CCCT",
+    "CVCT",
+    "TCT",
+    "CVCT_ratio",
+    "t50",
+    "I50",
+    "auc_y",
+    "beta",
+    "dT_CV",
+    "dTdt_max"
+  ],
+  "split": "frozen battery-level split; windows only",
+  "windows": {
+    "train": 7736,
+    "val": 2836,
+    "test": 2511
+  },
+  "loss": "Huber(delta=1.0) on 30-step SOH + 0.5 * Huber(anchor, last history SOH)",
+  "anchor_head": "predicted from history; no true anchor SOH input at inference",
+  "persistence_baseline": "uses last observed SOH; reference only, not the proposed model",
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 64,
+  "epochs": 30,
+  "scheduler": "ReduceLROnPlateau(factor=0.5, patience=3)",
+  "early_stopping_patience": 8,
+  "dropout": 0.1,
+  "checkpoint_selection": "best val MAE",
+  "seed": 42,
+  "ridge_alpha": 10.0,
+  "best_val_MAE": 0.25961798429489136,
+  "best_epoch": 29,
+  "environment": {
+    "torch": "2.5.1+cu121",
+    "device": "cpu (sm_120 unsupported)"
+  },
+  "history_log": [
+    {
+      "epoch": 1,
+      "train_loss": 1.988962493243607,
+      "val_MAE": 0.7623883485794067
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.778610553835146,
+      "val_MAE": 0.5219202041625977
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5652346702556452,
+      "val_MAE": 0.46076005697250366
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4779160972896505,
+      "val_MAE": 0.4722088873386383
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.4088564694251368,
+      "val_MAE": 0.481483519077301
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.3860454256988237,
+      "val_MAE": 0.4279027283191681
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.3390543465314755,
+      "val_MAE": 0.43381303548812866
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.34197946829334164,
+      "val_MAE": 0.3543591797351837
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.29792597264267173,
+      "val_MAE": 0.4098760783672333
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.2976214711890472,
+      "val_MAE": 0.3705958425998688
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.2791801396268107,
+      "val_MAE": 0.3491952419281006
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.26827420025385895,
+      "val_MAE": 0.3553503155708313
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.2555147512992141,
+      "val_MAE": 0.3231297731399536
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.2547116705525624,
+      "val_MAE": 0.3037926256656647
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.23729278222728048,
+      "val_MAE": 0.36940860748291016
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.2493066654271892,
+      "val_MAE": 0.3156886696815491
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.2361148705372766,
+      "val_MAE": 0.31151503324508667
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.23242439546900673,
+      "val_MAE": 0.33497393131256104
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.20840210281890328,
+      "val_MAE": 0.28299281001091003
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.19806608760338412,
+      "val_MAE": 0.2866564989089966
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.19869676066683883,
+      "val_MAE": 0.2978941798210144
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.19628884238812153,
+      "val_MAE": 0.27581968903541565
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.1911875091053954,
+      "val_MAE": 0.27397894859313965
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.18908131711238912,
+      "val_MAE": 0.27595341205596924
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.18275757239517038,
+      "val_MAE": 0.2887313663959503
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.18646325388270302,
+      "val_MAE": 0.32222989201545715
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.18005558207338326,
+      "val_MAE": 0.28089258074760437
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.17625182520332355,
+      "val_MAE": 0.2644932270050049
+    },
+    {
+      "epoch": 29,
+      "train_loss": 0.16710403305791402,
+      "val_MAE": 0.25961798429489136
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.16738656367008664,
+      "val_MAE": 0.2642340660095215
+    }
+  ]
+}

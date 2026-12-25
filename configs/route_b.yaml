@@ -1,0 +1,44 @@
+# 路线 B：原始 CV 序列 + 10 维 HI 的深度模型（N2 基线 / B1 PINN）
+seed: 42
+
+data:
+  features: outputs/features.csv
+  seq_dir: outputs/cv_sequences      # 180 个 npz（seq[n,64] + mask）
+  filter: [label_valid, model_eligible, cv_window_ok]
+
+features:
+  names: [CCCT, CVCT, TCT, CVCT_ratio, t50, I50, auc_y, beta, dT_CV, dTdt_max]
+  log1p: [CCCT, CVCT, TCT, t50, auc_y, beta]
+
+model:
+  seq_len: 64
+  channels: [16, 32, 64]             # 1D-CNN 每循环共享权重
+  kernels: [5, 5, 3]
+  hidden: [64, 64, 32, 64]           # HI MLP: [64,64,32]；融合层 32+32→64
+  n_seg: 8                           # 8 区间 mask-aware pooling（PPT 75 页）
+  dropout: 0.1
+
+training:
+  lr: 0.001
+  weight_decay: 0.0001
+  batch_size: 16
+  chunk_len: 32
+  stride: 16
+  epochs: 200
+  data_huber_delta: 0.01             # SOH 小数上的 1 pp
+  rec_huber_delta: 0.05              # 序列 I/I0 重建
+  patience: 20
+
+physics:
+  ratio: 0.1                          # 物理项（含重建）总贡献目标：数据项的 10%（滚动自适应）
+  lambda_rec: 1.0                     # 以下 λ 仅作开关（>0 启用），实际权重自适应决定
+  lambda_mono: 0.1
+  lambda_smooth: 0.01
+  lambda_ode: 0.1
+  lambda_range: 0.01
+  eps_mono: 0.002
+  warmup_epochs: 10
+  ramp_epochs: 20
+
+outputs:
+  dir: outputs/route_b
